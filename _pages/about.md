@@ -21,7 +21,7 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 During my graduate studies, my research primarily focused on few-shot learning, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML). <br> I am deeply grateful to Prof. Xiaofeng Zhu for instilling in me scientific rigor and logical thinking, and to Prof. Lei Feng and Prof. Zhu Sun for guiding me toward the research frontier and shaping my research mindset. I believe that good research does not usually require sophisticated methods, offering readers fresh perspectives and meaningful insights is enough.
 
-
+Now, I'm a bit sick and tired of chasing benchmark performance, and I often wonder how much these marginal improvements actually matter in real-world applications. With this in mind, I came to the Department of Biomedical Engineering at NUS to explore Generative AI for Medicine, aiming to bring tangible benefits to clinicians and patients. My current research focuses on **ophthalmic surgical video understanding**. I warmly welcome researchers and clinicians interested in my research to reach out for discussions and potential collaborations!
 
 
 
