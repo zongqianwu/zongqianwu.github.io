@@ -49,7 +49,16 @@ During my graduate studies, my research primarily focused on few-shot learning, 
 - *2025.12:* Northern Automation Control Scholarship;  *2024.07:* China Scholarship Council (CSC) Scholarship;
 - *2023.06:* Outstanding graduate of Guangxi Normal University;  *2022.09:* National scholarship;
 - *2022.09:* Academic star scholarship (10 students in the school each year).
-  
+
+
+
+# Student Mentoring
+
+I have been fortunate to mentor the following talented students.
+
+- **Master:** Yujing Liu (GXNU → GU, PhD Student), Yuanpeng Li (GXNU), and Tianyu Li (UESTC);
+- **Undergraduat:** Baoduo Xu (UESTC → NJU, PhD Student), Ruochen Cui (UESTC → CAS, PhD Student), Zerong Hu (HNU → HNU, Master Student), and Tianyou Chen (HNU → HNU, Master Student).
+
 
 
 # Reviewer
