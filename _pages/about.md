@@ -29,7 +29,7 @@ During my graduate studies, my research primarily focused on few-shot learning, 
 
 
 # Work Experience
-- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.svg" alt="NUS" style="width: 30px; height: 30px;" />, Working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>.
+- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.svg" alt="NUS" style="width: 40px; height: 40px;" />, Working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>.
 
 
 
