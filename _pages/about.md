@@ -28,6 +28,10 @@ During my graduate studies, my research primarily focused on few-shot learning, 
 <!-- <span style="color: #00f;"> *(CN: 在我的硕士阶段，我主要研究图数据上的高效学习，尤其关注小样本学习场景（相关成果发表于 IJCAI 2022 和 AAAI 2024）。在博士一年级期间，我开始关注一些突破传统小样本学习局限的新范式，例如提示学习（相关成果发表于 ACM-MM 2024 和 Information Fusion 2025），该方法通过调节输入来适配像 CLIP 这样强大的预训练模型。然而，随着近年来大模型生成能力的快速发展，许多传统的小样本学习方法变得不再适用。因此，我将研究重心转向了对大模型生成能力的深入探索与利用（相关成果发表于 ICML 2025，另有一篇论文在审）。展望未来，从2026年开始，我计划将这些生成能力应用于AI医疗领域。不仅仅追求像 NLP 和 CV 领域中的性能提升，而是更多致力于通过已有方法解决实际的临床问题和医疗挑战。)* </span> -->
 
 
+# Work Experience
+- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.png" alt="NUS" style="width: 30px; height: 30px;" />, Working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>.
+
+
 
 # Educations
 - *2023.09 - 2026.06 (**PhD**):* UESTC <img src="images/UESTC.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=krryaDkAAAAJ"> Prof.Heng Tao Shen</a>. 
