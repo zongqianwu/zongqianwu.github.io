@@ -29,20 +29,15 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 # 📖 Educations
 - *2024.10 - 2025.10 (**Visiting PhD**):* SUTD <img src="images/SUTD.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=KomQOFkAAAAJ"> Prof.Lei Feng</a>.
-- *2023.09 - Present (**PhD**):* UESTC <img src="images/UESTC.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=krryaDkAAAAJ"> Prof.Heng Tao Shen</a>. 
-- *2020.09 - 2023.06 (**Master**):* Guangxi Normal University <img src="images/GXNU.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=heE6vKAAAAAJ"> Prof.Shichao Zhang</a>. 
+- *2023.09 - Present (**PhD**):* UESTC <img src="images/UESTC.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu (IEEE Fellow)</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=krryaDkAAAAJ"> Prof.Heng Tao Shen (IEEE Fellow)</a>. 
+- *2020.09 - 2023.06 (**Master**):* Guangxi Normal University <img src="images/GXNU.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu (IEEE Fellow)</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=heE6vKAAAAAJ"> Prof.Shichao Zhang</a>. 
 - *2016.09 - 2020.06 (**Bachelor**):* Yulin Normal University <img src="images/YLNU.png" alt="11" style="width: 30px; height: 30px;" />, Applied Statistics. 
 
 
 
 # 🔥 News
-- *2025.09*: &nbsp;🎉🎉 One paper accepted by Information Fusion!
-- *2025.06*: &nbsp;🎉🎉 One paper accepted by IPM!
-- *2025.05*: &nbsp;🎉🎉 One paper accepted by ICML 2025!
-- *2024.10*: &nbsp;⛄⛄ I will be going to SUTD in Singapore for a visiting PhD program.
-- *2024.07*: &nbsp;🎉🎉 One paper accepted by ACM Multimedia 2024!
-- *2024.05*: &nbsp;🎉🎉 One paper accepted by KBS!
-- *2023.11*: &nbsp;🎉🎉 One paper accepted by AAAI 2024!
+- *2026.05*: &nbsp;⛄⛄ Defend my PhD's dissertation.
+- *2024.10*: &nbsp;⛄⛄ I will be going to SUTD in Singapore for a visiting PhD program (Supported by CSC Scholarship).
 - *2023.09*: &nbsp;⛄⛄ I am going to UESTC in Chengdu to pursue a doctoral degree.
 - *2023.06*: &nbsp;⛄⛄ Defend my master's dissertation.
 
