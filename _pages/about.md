@@ -29,7 +29,7 @@ Now, I'm a bit sick and tired of chasing benchmark performance, and I often wond
 
 
 # Work Experience
-- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.svg" alt="NUS" style="width: 50px; height: 50px;" />, Working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>.
+- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.svg" alt="NUS" style="width: 50px; height: 50px;" />, Working with <a href="https://yuemingjin.github.io/">Prof.Yueming Jin</a>.
 
 
 
