@@ -17,8 +17,6 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Computer Science PhD candidate at University of Electronic Science and Technology of China (UESTC). I obtained my master's degree in Software Engineering at Guangxi Normal University (GXNU) in 2023 under the supervision of <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu</a>. Before that, received my bachelor's degree in Applied Statistics at Yulin Normal University in 2020.
-
 I am currently a Research Fellow at the National University of Singapore (NUS), working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>. I received my Ph.D. in Computer Science from the University of Electronic Science and Technology of China (UESTC) under the supervision of <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ">Prof. Xiaofeng Zhu</a>.
 
 
