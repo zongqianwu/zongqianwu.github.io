@@ -27,7 +27,7 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 
 
-# 📖 Educations
+# Educations
 - *2023.09 - 2026.06 (**PhD**):* UESTC <img src="images/UESTC.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=krryaDkAAAAJ"> Prof.Heng Tao Shen</a>. 
 - *2024.10 - 2025.10 (**Visiting PhD**):* SUTD <img src="images/SUTD.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=KomQOFkAAAAJ"> Prof.Lei Feng</a>.
 - *2020.09 - 2023.06 (**Master**):* Guangxi Normal University <img src="images/GXNU.png" alt="11" style="width: 30px; height: 30px;" />, Guiding Instructor: <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ"> Prof.Xiaofeng Zhu</a>, Team Instructors: <a href="https://scholar.google.com/citations?hl=zh-CN&user=heE6vKAAAAAJ"> Prof.Shichao Zhang</a>. 
@@ -35,7 +35,7 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 
 
-# 🔥 News
+# News
 - *2026.06*: &nbsp;🎓🎓 Defend my PhD's dissertation.
 - *2024.10*: &nbsp;✈️✈️ I am going to Singapore for a visiting PhD program (Supported by CSC Scholarship).
 - *2023.09*: &nbsp;✈️✈️ I am going to Chengdu to pursue a doctoral degree.
@@ -43,14 +43,14 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 
 
-# 🎖 Honors and Awards
+# Honors and Awards
 - *2025.12:* Northern Automation Control Scholarship;  *2024.07:* China Scholarship Council (CSC) Scholarship;
 - *2023.06:* Outstanding graduate of Guangxi Normal University;  *2022.09:* National scholarship;
 - *2022.09:* Academic star scholarship (10 students in the school each year).
   
 
 
-# 📢 Reviewer
+# Reviewer
 - Conference: ICML, ICLR, NeurIPS, AAAI, ACM Multimedia, WWW, ECAI, AISTATS, etc.
 - Journal: TIP, TKDE, TCSVT, Pattern Recognition, Expert Systems With Applications, Neurocomputing, etc.
 
