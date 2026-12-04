@@ -57,7 +57,7 @@ During my graduate studies, my research primarily focused on few-shot learning, 
 I have been fortunate to mentor the following passionate students:
 
 - **Master:** Yujing Liu (GXNU → GU, PhD Student), Yuanpeng Li (GXNU), and Tianyu Li (UESTC);
-- **Undergraduat:** Baoduo Xu (UESTC → NJU, PhD Student), Ruochen Cui (UESTC → CAS, PhD Student), Zerong Hu (HNU → HNU, Master Student), and Tianyou Chen (HNU → HNU, Master Student).
+- **Undergraduate:** Baoduo Xu (UESTC → NJU, PhD Student), Ruochen Cui (UESTC → CAS, PhD Student), Zerong Hu (HNU → HNU, Master Student), and Tianyou Chen (HNU → HNU, Master Student).
 
 
 
