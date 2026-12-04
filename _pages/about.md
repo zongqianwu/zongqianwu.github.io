@@ -42,7 +42,7 @@ Now, I'm a bit sick and tired of chasing benchmark performance, and I often wond
 
 
 # News
-- *2026.08*: &nbsp;✈️✈️ I am going to Singapore for work! Working in an English environment is still challenging for me, but I'm actively working on improving my English skills.
+- *2026.08*: &nbsp;✈️✈️ I am going to Singapore for work! Working in an English-speaking environment is still challenging for me, but I'm actively working on improving my English skills.
 - *2026.06*: &nbsp;🎓🎓 Defend my PhD's dissertation.
 - *2024.10*: &nbsp;✈️✈️ I am going to Singapore for a visiting PhD program (Supported by CSC Scholarship).
 - *2023.09*: &nbsp;✈️✈️ I am going to Chengdu to pursue a doctoral degree.
