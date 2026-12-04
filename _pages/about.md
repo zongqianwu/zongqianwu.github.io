@@ -19,6 +19,8 @@ redirect_from:
 
 I am currently a Research Fellow at the National University of Singapore (NUS), working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>. I received my Ph.D. in Computer Science from the University of Electronic Science and Technology of China (UESTC) under the supervision of <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ">Prof. Xiaofeng Zhu (IEEE Fellow)</a>.
 
+During my graduate studies, my research primarily focused on few-shot learning, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML).
+
 
 
 
