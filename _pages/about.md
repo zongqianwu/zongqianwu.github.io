@@ -52,23 +52,7 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
   
 
 
-# 🌝 Reviewer
-- ICML 2025, 2026
-- ICLR 2025, 2026
-- NeurIPS 2024, 2025
-- AAAI 2024, 2025, 2026
-- IJCAI 2024, 2025, 2026
-- AISTATS 2025, 2026
-- ECAI 2025
-- PAKDD 2026
-- ACM Multimedia 2023, 2024
-- Neurocomputing
-- Neural Networks
-- Pattern Recognition
-- Neural Processing Letters
-- The Journal of Supercomputing
-- Expert Systems With Applications
-- IEEE Transactions on Image Processing
-- IEEE Transactions on Knowledge and Data Engineering
-- IEEE Transactions on Circuits and Systems for Video Technology
+# 📢 Reviewer
+- Conference: ICML, ICLR, NeurIPS, AAAI, ACM Multimedia, WWW, ECAI, AISTATS, etc.
+- Journal: TIP, TKDE, TCSVT, Pattern Recognition, Expert Systems With Applications, Neurocomputing, etc.
 
