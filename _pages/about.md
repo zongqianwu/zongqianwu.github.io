@@ -36,78 +36,10 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 
 # 🔥 News
-- *2026.05*: &nbsp;⛄⛄ Defend my PhD's dissertation.
-- *2024.10*: &nbsp;⛄⛄ I will be going to SUTD in Singapore for a visiting PhD program (Supported by CSC Scholarship).
-- *2023.09*: &nbsp;⛄⛄ I am going to UESTC in Chengdu to pursue a doctoral degree.
-- *2023.06*: &nbsp;⛄⛄ Defend my master's dissertation.
-
-
-# 📝 Publications (partial)
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv 2025</div><img src='images/Uniform-TTS.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Mitigating Strategy-Selection Bias in Reasoning for More Effective Test-Time Scaling](https://arxiv.org/pdf/2509.17905)  
-
-🍉&nbsp; [**Code**](https://github.com/zongqianwu/Uniform-TTS)
-
-**Zongqian Wu**, Baoduo Xu, Tianyu Li, Zhu Sun, Xiaofeng Zhu<sup>\*</sup>, Lei Feng<sup>\*</sup>
-
-- Test-time scaling (TTS) has been shown to improve the performance of large language models (LLMs) by sampling and aggregating diverse reasoning paths. However, existing research has overlooked a critical issue: selection bias of reasoning strategies during scaling. Specifically, when generating reasoning processes, LLMs tend to follow certain strategies while neglecting other valid alternatives, resulting in insufficient exploration of the solution space. To further understand the impact of this bias, we present a theoretical analysis that reveals when it undermines the effectiveness of test-time scaling. Motivated by this theoretical insight, we introduce TTS-Uniform, a framework designed to mitigate the selection bias of reasoning strategies.
-</div>
-</div>
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/st-cot.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Rethinking Chain-of-Thought from the Perspective of Self-Training](https://arxiv.org/pdf/2412.10827)  
-
-🍉&nbsp; [**Code**](https://github.com/zongqianwu/ST-COT)
-
-**Zongqian Wu<sup>†</sup>**, Baoduo Xu<sup>†</sup>, Ruochen Cui, Mengmeng Zhan, Xiaofeng Zhu<sup>\*</sup>, Lei Feng<sup>\*</sup>
-
-- Chain-of-thought (CoT) reasoning has emerged as an effective approach for activating latent capabilities in LLMs. We observe that CoT shares significant similarities with self-training in terms of their learning processes. Motivated by these parallels, this paper explores the underlying relationship between CoT and self-training, demonstrating how insights from self-training can enhance CoT performance.
-</div>
-</div>
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM Multimedia 2024</div><img src='images/AMMPL.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Adaptive Multi-Modality Prompt Learning](https://arxiv.org/pdf/2312.00823.pdf) 
-
-**Zongqian Wu**, Yujing Liu, Mengmeng Zhan, Ping Hu, Xiaofeng Zhu<sup>\*</sup>
-
-- This paper introduces multi-modality prompt learning to address limitations in current methods, enhancing generalization by considering the impact of meaningless patches in images and simultaneously addressing in-sample and out-of-sample generalization.
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2024</div><img src='images/KD-FSNC.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Self-training based Few-shot Node Classification by Knowledge Distillation](https://ojs.aaai.org/index.php/AAAI/article/view/29530)
-
-**Zongqian Wu<sup>†</sup>**, Yujie Mo<sup>†</sup>, Peng Zhou, Shangbo Yuan, Xiaofeng Zhu<sup>\*</sup>
-
-- This paper introduces a novel self-training FSNC method that addresses the limitations of existing approaches, leveraging representation and pseudo-label distillation techniques to enhance the utilization of base set information and mitigate the impact of low-quality pseudo-label.
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2022</div><img src='images/IA-FSNC.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Information Augmentation for Few-shot Node Classifcation](https://www.ijcai.org/proceedings/2022/0500.pdf) 
-
-**Zongqian Wu**, Peng Zhou, Guoqiu Wen, Yingying Wan, Junbo Ma, Debo Cheng, Xiaofeng Zhu<sup>\*</sup>
-
-- This paper proposes a new data augmentation method for few-shot node classification on graph data, mitigating issues with time costs and structural exploration. It involves efficient parameter initialization and fine-tuning with support and shot augmentation.
-</div>
-</div>
+- *2026.06*: &nbsp;🎓🎓 Defend my PhD's dissertation.
+- *2024.10*: &nbsp;✈️✈️ I am going to Singapore for a visiting PhD program (Supported by CSC Scholarship).
+- *2023.09*: &nbsp;✈️✈️ I am going to Chengdu to pursue a doctoral degree.
+- *2023.06*: &nbsp;🎓🎓 Defend my Master's dissertation.
 
 
 
