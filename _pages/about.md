@@ -19,7 +19,7 @@ redirect_from:
 
 I am currently a Research Fellow at the National University of Singapore (NUS), working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>. I received my Ph.D. in Computer Science from the University of Electronic Science and Technology of China (UESTC) under the supervision of <a href="https://scholar.google.com/citations?user=-bk1CrcAAAAJ">Prof. Xiaofeng Zhu (IEEE Fellow)</a>.
 
-During my graduate studies, my research primarily focused on few-shot learning, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML).
+During my graduate studies, my research primarily focused on few-shot learning, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML). I am deeply grateful to Prof. Xiaofeng Zhu for instilling in me scientific rigor and logical thinking, and to Prof. Lei Feng and Prof. Zhu Sun for guiding me toward the research frontier and shaping my research mindset. To me, good research is simply about offering meaningful insights, rather than sophisticated methods or impressive results. I believe that good research does not necessarily require sophisticated methods or impressive results; offering readers fresh perspectives and meaningful insights is enough.
 
 
 
@@ -29,7 +29,7 @@ During my graduate studies, my research primarily focused on few-shot learning, 
 
 
 # Work Experience
-- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.svg" alt="NUS" style="width: 40px; height: 40px;" />, Working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>.
+- *2026.08 - Present (**Research Fellow**):* National University of Singapore <img src="images/NUS.svg" alt="NUS" style="width: 50px; height: 50px;" />, Working with <a href="https://yuemingjin.github.io/">Prof. Yueming Jin</a>.
 
 
 
