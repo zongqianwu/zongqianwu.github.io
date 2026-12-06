@@ -38,7 +38,24 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 
 <span class="glow-red">What I did:</span> During my graduate studies, my research primarily focused on few-shot learning, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML). <br> I am deeply grateful to Prof. Xiaofeng Zhu for instilling in me scientific rigor and logical thinking, and to Prof. Lei Feng and Prof. Zhu Sun for guiding me toward the research frontier and shaping my research mindset. I believe that good research does not usually require sophisticated methods, offering readers fresh perspectives and meaningful insights is enough.
 
-<span style="color: red; font-style: italic;">What I do:</span> I'm a bit sick and tired of chasing benchmark performance, and I often wonder how much these marginal improvements actually matter in real-world applications. With this in mind, I came to the Department of Biomedical Engineering at NUS to explore Generative AI for Medicine, aiming to bring tangible benefits to clinicians and patients. My current research focuses on **ophthalmic surgical video understanding**. I warmly welcome researchers and clinicians interested in my research to reach out for discussions and potential collaborations!
+<style>
+@keyframes redGlow {
+    from {
+        text-shadow: 0 0 0 transparent;
+    }
+    to {
+        text-shadow: 0 0 8px #ff174488,
+                     0 0 15px #ff174455;
+    }
+}
+.glow-red {
+    color: #FF1744;
+    font-weight: bold;
+    animation: redGlow 1.8s ease-in-out infinite alternate;
+}
+</style>
+
+<span class="glow-red">What I do:</span> I'm a bit sick and tired of chasing benchmark performance, and I often wonder how much these marginal improvements actually matter in real-world applications. With this in mind, I came to the Department of Biomedical Engineering at NUS to explore Generative AI for Medicine, aiming to bring tangible benefits to clinicians and patients. My current research focuses on **ophthalmic surgical video understanding**. I warmly welcome researchers and clinicians interested in my research to reach out for discussions and potential collaborations!
 
 
 
