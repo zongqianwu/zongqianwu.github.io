@@ -70,3 +70,16 @@ I have been fortunate to mentor the following passionate students:
 - Conference: ICML, ICLR, NeurIPS, AAAI, ACM Multimedia, WWW, ECAI, AISTATS, etc.
 - Journal: TIP, TKDE, TCSVT, Pattern Recognition, Expert Systems With Applications, Neurocomputing, etc.
 
+
+<div style="text-align: center; font-size: 12px; color: #999; margin-top: 40px; padding-top: 15px; border-top: 1px solid #eee;">
+  Last updated: {{ site.time | date: "%b %d, %Y" }}
+  &nbsp;|&nbsp;
+  Visits: <span id="busuanzi_site_pv">--</span>
+  &nbsp;|&nbsp;
+  Visitors: <span id="busuanzi_site_uv">--</span>
+</div>
+
+<script defer src="https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js"></script>
+
+
+
