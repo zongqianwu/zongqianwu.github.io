@@ -36,7 +36,7 @@ I am currently a Research Fellow at the National University of Singapore (NUS), 
 }
 </style>
 
-<span class="glow-red">What I did:</span> During my graduate studies, my research primarily focused on few-shot learning, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML). <br> I am deeply grateful to Prof. Xiaofeng Zhu for instilling in me scientific rigor and logical thinking, and to Prof. Lei Feng and Prof. Zhu Sun for guiding me toward the research frontier and shaping my research mindset. I believe that good research does not usually require sophisticated methods, offering readers fresh perspectives and meaningful insights is enough.
+<span class="glow-red">What I did:</span> During my graduate studies, my research primarily focused on **few-shot learning**, evolving from few-shot node classification on graph-structured data (IJCAI, IP&M, AAAI, and KBS) to few-shot image classification with vision-language models (e.g., CLIP) (ACM MM and Information Fusion), and further to few-shot text reasoning by leveraging the generative capabilities of large language models (ICML). <br> I am deeply grateful to Prof. Xiaofeng Zhu for instilling in me scientific rigor and logical thinking, and to Prof. Lei Feng and Prof. Zhu Sun for guiding me toward the research frontier and shaping my research mindset. I believe that good research does not usually require sophisticated methods, offering readers fresh perspectives and meaningful insights is enough.
 
 <style>
 @keyframes redGlow {
